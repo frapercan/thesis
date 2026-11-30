@@ -1,7 +1,7 @@
 # Thesis
 
 LaTeX sources for the doctoral thesis of Francisco Miguel Pérez Canales
-(PROTEA, Protein functional Embedding-based Annotation).
+(PROTEA, PROtein functional Embedding-based Annotation).
 
 Co-supervisors: David Orellana-Martín and Ana M. Rojas.
 
