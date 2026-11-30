@@ -53,6 +53,7 @@ welcome as a draft. The author decides what enters the text.
 
 ## Licence
 
-The repository has no licence file yet: the author has not chosen the licence under
-which the manuscript may be reused. A correction you contribute enters the manuscript at
-the author's discretion.
+The manuscript is licensed under the Creative Commons Attribution 4.0 International
+licence ([LICENSE](LICENSE)): it may be shared and adapted with attribution. By
+contributing a correction you agree that it is licensed the same way; the author decides
+whether it enters the manuscript.
