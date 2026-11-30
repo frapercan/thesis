@@ -90,23 +90,23 @@ that compute is not wasted on proteins with no ground-truth signal.
 
 The experiments in this chapter are not a survey. They are a sequence, and
 the sequence has a rule: each step varies one thing and holds everything
-else at a value an earlier step chose. A step is called a rung, and the
-constants a rung holds are the answers of the rungs below it.
+else at a value an earlier step chose. The constants a step holds are the
+answers of the steps before it.
 
 That rule is what makes the sequence load-bearing rather than decorative.
-If a rung's answer later changes, every rung that held it constant is
+If a step's answer later changes, every step that held it constant is
 invalidated, and the dependency is written down so that the invalidation is
 visible rather than remembered. An arm sweep whose steps do not declare what
 they stand on is a list of experiments in chronological order.
 
-The rungs are declared before they run, in a form that is checked
+The steps are declared before they run, in a form that is checked
 automatically: what each one varies, named down to the field of the job
-payload that carries it, and what each one holds, named with the rung that
-decided it. A dispatched job whose varied axes contradict its declared rung
+payload that carries it, and what each one holds, named with the step that
+decided it. A dispatched job whose varied axes contradict its declared step
 is a mistake the declaration can catch.
 
 The cost of not having it is not hypothetical. A grid of forty-eight arms
-ran two of its rung's three declared axes; the third, the weighting that
+ran two of its step's three declared axes; the third, the weighting that
 turns neighbour evidence into a score, was never varied. It was not set to
 a default that had been chosen, but to the value the code falls back on
 when no scoring configuration is supplied, which is arithmetically the
@@ -115,7 +115,7 @@ or the published tables recorded that a declared axis had gone unswept,
 and the omission was found only when someone asked what the numbers were
 measuring.
 
-\paragraph{How every rung reports.}
+\paragraph{How every step reports.}
 No result in this chapter is reported over the whole population. Every
 figure is given per stratum, and the stratum that matters most is the
 sequence identity of the query to its nearest annotated donor.
@@ -152,7 +152,7 @@ majority of the cohort in the near-identical band, which empties every
 other band and makes the axis unreadable.
 
 \paragraph{What the swept axes are worth.}
-The nearest-neighbour arm sweep's first rung sweeps three things: the representation, the
+The nearest-neighbour arm sweep's first step sweeps three things: the representation, the
 number of neighbours retrieved, and the weighting that turns neighbour
 evidence into a score. All three have now been measured on one frame, and
 the result is worth stating as a result rather than as preparation for a
@@ -216,7 +216,7 @@ and no absolute reachability figure is quoted in this work for that
 reason.
 
 \paragraph{What a code has to keep.}
-One result from this rung is directly actionable in what is served, and
+One result from this step is directly actionable in what is served, and
 reaching it required correcting the same measurement twice.
 
 Quantising the served sparse code and measuring retrieval over the whole
@@ -308,11 +308,11 @@ here licenses a narrow code as a feature vector.
 
 % ────────────────────────────────────────────────────────────
 \paragraph{What this leaves.}
-The honest reading of the first rung is that the levers it was built to
+The honest reading of the first step is that the levers it was built to
 sweep are small at the point where the method is actually operated, and
 that the one large effect it found is a property of the query rather than
 a choice available to the method. That is a finding about the shape of the
-problem, and it sets what a later rung has to clear: an intervention worth
+problem, and it sets what a later step has to clear: an intervention worth
 reporting must move the hard band, because the easy band has been shown to
 be insensitive to every choice measured here.
 
@@ -1371,7 +1371,7 @@ At the winning $K$, the eight representations span \textbf{0.0188}. An
 fifty times larger do not clear two points of separation from it. Read across the
 row rather than down the column, this is not a finding about which representation
 wins. It is a finding about how little the representation matters in this regime,
-and it sets a ceiling on what the remaining rungs of this thesis can hope to gain
+and it sets a ceiling on what the remaining steps of this thesis can hope to gain
 by substituting one language model for another.
 
 \paragraph{An instrument that was measuring itself.}
@@ -1438,7 +1438,7 @@ embedding-transfer literature reports its central claim.
 
 That is too thin a population to carry a claim of the same kind, and it is a
 property of how the evaluation window was chosen rather than of the method. The
-next rung addresses it directly, by widening the temporal window, which raises the
+next step addresses it directly, by widening the temporal window, which raises the
 no-knowledge partition from 523 proteins to 3{,}031 and the sub-20 per cent cell
 from 287 to 928.
 
