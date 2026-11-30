@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you cite this thesis, please cite it using these metadata."
+type: software
+title: "PROTEA: PROtein functional Embedding-based Annotation (doctoral thesis manuscript)"
+abstract: >-
+  LaTeX sources of the doctoral thesis on PROTEA (PROtein functional Embedding-based
+  Annotation), an open science platform for protein function prediction, Universidad
+  de Sevilla, and their build.
+authors:
+  - family-names: "Pérez Canales"
+    given-names: "Francisco Miguel"
+    orcid: "https://orcid.org/0009-0008-6422-2303"
+repository-code: "https://github.com/frapercan/thesis"
+license: CC-BY-4.0
+keywords:
+  - "doctoral thesis"
+  - "protein function prediction"
+  - "Gene Ontology"
+preferred-citation:
+  type: thesis
+  title: "PROTEA: PROtein functional Embedding-based Annotation"
+  thesis-type: "Doctoral thesis"
+  authors:
+    - family-names: "Pérez Canales"
+      given-names: "Francisco Miguel"
+      orcid: "https://orcid.org/0009-0008-6422-2303"
+  institution:
+    name: "Universidad de Sevilla"
+  url: "https://github.com/frapercan/thesis"
