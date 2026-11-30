@@ -85,8 +85,8 @@ Only the 20,281 delta proteins are used as queries for prediction, ensuring
 that compute is not wasted on proteins with no ground-truth signal.
 
 % ────────────────────────────────────────────────────────────
-\subsection{The Experimental Ladder}
-\label{subsec:ladder}
+\subsection{The Nearest-Neighbour Arm Sweep}
+\label{subsec:nearest-neighbour-arm-sweep}
 
 The experiments in this chapter are not a survey. They are a sequence, and
 the sequence has a rule: each step varies one thing and holds everything
@@ -96,7 +96,7 @@ constants a rung holds are the answers of the rungs below it.
 That rule is what makes the sequence load-bearing rather than decorative.
 If a rung's answer later changes, every rung that held it constant is
 invalidated, and the dependency is written down so that the invalidation is
-visible rather than remembered. A ladder whose steps do not declare what
+visible rather than remembered. An arm sweep whose steps do not declare what
 they stand on is a list of experiments in chronological order.
 
 The rungs are declared before they run, in a form that is checked
@@ -152,7 +152,7 @@ majority of the cohort in the near-identical band, which empties every
 other band and makes the axis unreadable.
 
 \paragraph{What the swept axes are worth.}
-The ladder's first rung sweeps three things: the representation, the
+The nearest-neighbour arm sweep's first rung sweeps three things: the representation, the
 number of neighbours retrieved, and the weighting that turns neighbour
 evidence into a score. All three have now been measured on one frame, and
 the result is worth stating as a result rather than as preparation for a
