@@ -1,0 +1,31 @@
+% ============================================================
+%  Marks of the front matter's skeleton
+% ============================================================
+% The title page, the abstract and the introduction are a skeleton, rewritten
+% from the route's frame (the author's decision of 2026-11-30): headings, one-line
+% notes that say what each paragraph must say, the author's prose slots, and
+% every number as a cited-reading key or the word "pending". The prose is the
+% author's. Remove this file, and its \input in thesis.tex, once the notes and
+% slots have been replaced by his text.
+
+% What a paragraph must say. The paragraph itself is the author's.
+\newcommand{\paragraphnote}[1]{%
+  \par\noindent{\small\sffamily\color{proteagreen!70!black}%
+  \textbf{[Paragraph]}~#1}\par\smallskip}
+
+% A slot for the author's own prose: the question, the three family
+% introductions and the limits, as the surfaces design names them.
+\newcommand{\authorprose}[2]{%
+  \par\noindent{\small\sffamily\color{BurntOrange!85!black}%
+  \textbf{[The author's prose: #1]}~#2}\par\smallskip}
+
+% A cited reading, by its key (surfaces design, section 5.1). Stand-in until
+% the cited-readings package declares the keys in generated/readings.tex: until
+% then every key prints "pending", with the key beside it.
+\providecommand{\reading}[1]{%
+  \textbf{pending}\,{\footnotesize\ttfamily[\detokenize{#1}]}}
+
+% A number whose reading is not produced yet, and whose key cannot be named
+% yet: the word "pending", with what it waits for.
+\newcommand{\pendingreading}[1]{%
+  \textbf{pending}\,{\footnotesize[#1]}}
